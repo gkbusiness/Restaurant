@@ -13,7 +13,8 @@ const menu=[
 {name:'Berry Dream',category:'Desserts',desc:'Whipped cream · berries · vanilla crumb',price:329,image:dishes[1].image,tag:'SWEET FINISH'},
 {name:'Garden Bowl',category:'Indian',desc:'Seasonal greens · grains · citrus dressing',price:389,image:dishes[2].image,tag:'FRESH & BRIGHT'},
 {name:'Midnight Mocha',category:'Beverages',desc:'Slow coffee · dark chocolate · silky cream',price:249,image:dishes[3].image,tag:'BAR SPECIAL'},
-{name:'Crispy Chilli Potato',category:'Chinese',desc:'Crisp potatoes · chilli glaze · spring onion',price:269,image:'https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=700&q=85',tag:'CROWD PLEASER'},\n{name:'Slow Braised Cottage Curry',category:'Main Course',desc:'Slow simmered curry · toasted spices · fresh coriander',price:459,image:'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=85',tag:'SLOW COOKED'}
+{name:'Crispy Chilli Potato',category:'Chinese',desc:'Crisp potatoes · chilli glaze · spring onion',price:269,image:'https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=700&q=85',tag:'CROWD PLEASER'},
+{name:'Slow Braised Cottage Curry',category:'Main Course',desc:'Slow simmered curry · toasted spices · fresh coriander',price:459,image:'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=85',tag:'SLOW COOKED'}
 ];
 let activeDish=0,activeConfig=null,configQty=1,cart=JSON.parse(localStorage.getItem('sagar-cart')||'[]'),toastTimer;
 function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2300)}
