@@ -8,12 +8,12 @@ const menu=[
 {name:'Smoky Paneer Tikka',category:'Starters',desc:'Charred paneer · mint yoghurt · spice dust',price:329,image:'https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=700&q=85',tag:'HOUSE FAVOURITE'},
 {name:'The Royal Thali',category:'Indian',desc:'A little of everything, made with care',price:649,image:dishes[0].image,tag:'SIGNATURE'},
 {name:'Wok Tossed Noodles',category:'Chinese',desc:'Crisp vegetables · sesame · house wok sauce',price:289,image:'https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=85',tag:'WOK FRESH'},
-{name:'Margherita Classica',category:'Italian',desc:'Tomato · fior di latte · fresh basil',price:449,image:'https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=700&q=85',tag:'WOOD FIRED'},
-{name:'Firehouse Burger',category:'Starters',desc:'Smash patty · aged cheddar · house relish',price:379,image:'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=85',tag:'BEST SELLER'},
+{name:'Margherita Classica',category:'Pizza',desc:'Tomato · fior di latte · fresh basil',price:449,image:'https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=700&q=85',tag:'WOOD FIRED'},
+{name:'Firehouse Burger',category:'Burgers',desc:'Smash patty · aged cheddar · house relish',price:379,image:'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=85',tag:'BEST SELLER'},
 {name:'Berry Dream',category:'Desserts',desc:'Whipped cream · berries · vanilla crumb',price:329,image:dishes[1].image,tag:'SWEET FINISH'},
 {name:'Garden Bowl',category:'Indian',desc:'Seasonal greens · grains · citrus dressing',price:389,image:dishes[2].image,tag:'FRESH & BRIGHT'},
 {name:'Midnight Mocha',category:'Beverages',desc:'Slow coffee · dark chocolate · silky cream',price:249,image:dishes[3].image,tag:'BAR SPECIAL'},
-{name:'Crispy Chilli Potato',category:'Chinese',desc:'Crisp potatoes · chilli glaze · spring onion',price:269,image:'https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=700&q=85',tag:'CROWD PLEASER'}
+{name:'Crispy Chilli Potato',category:'Chinese',desc:'Crisp potatoes · chilli glaze · spring onion',price:269,image:'https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=700&q=85',tag:'CROWD PLEASER'},\n{name:'Slow Braised Cottage Curry',category:'Main Course',desc:'Slow simmered curry · toasted spices · fresh coriander',price:459,image:'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=700&q=85',tag:'SLOW COOKED'}
 ];
 let activeDish=0,activeConfig=null,configQty=1,cart=JSON.parse(localStorage.getItem('sagar-cart')||'[]'),toastTimer;
 function toast(t){const el=$('#toast');el.textContent=t;el.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>el.classList.remove('show'),2300)}
