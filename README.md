@@ -25,7 +25,7 @@ Then visit http://localhost:8000.
 - Mailto-based order enquiry handoff.
 
 ## Integration status
-Online payment, live reservations, delivery, inventory and order management are **not connected**. The cart's “Continue to enquiry” action opens a prefilled email and does not submit or charge an order. Replace the sample restaurant location, phone and email before publishing.
+Online payment, live reservations, delivery, inventory and order management are **not connected**. The cart's “Continue to enquiry” action opens a prefilled email and does not submit or charge an order. Restaurant address, opening hours, contact email/phone, verified reviews and final menu prices must be supplied by the restaurant before public launch. The site intentionally avoids inventing these details.
 
 ## Stack
 HTML5, CSS3, Vanilla JavaScript, Three.js, GSAP + ScrollTrigger, Lucide icons.
